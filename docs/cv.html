@@ -17,7 +17,202 @@
       <nav aria-label="Main navigation"><a href="index.html">Home</a> <a href="cv.html" aria-current="page">CV</a></nav>
     </div>
   </div>
-  <main id="main" class="content"><h1>CV</h1>
+  <main id="main" class="content"><div class="cv">
+  <nav class="cv-nav" aria-label="CV sections">
+    <a href="#general-information">General Information</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#research-experience">Research Experience</a>
+    <a href="#publications">Publications</a>
+    <a href="#honors-and-awards">Honors and Awards</a>
+    <a href="#technical-skills">Technical Skills</a>
+  </nav>
+
+  <div class="cv-body">
+    <h1>Curriculum Vitae</h1>
+
+    <section id="general-information">
+      <h2>General Information</h2>
+      <dl class="cv-facts">
+        <dt>Full Name</dt><dd>Zhefeng Cao</dd>
+        <dt>Position</dt><dd>PhD Student in Civil Engineering</dd>
+        <dt>Affiliation</dt><dd>The Hong Kong University of Science and Technology (HKUST)</dd>
+        <dt>Email</dt><dd><a href="mailto:zcaoao@connect.ust.hk">zcaoao@connect.ust.hk</a></dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/CaoZhefeng">github.com/CaoZhefeng</a></dd>
+        <dt>Research Interests</dt><dd>Humanoid motion tracking, robot learning, optimal control and motion planning</dd>
+      </dl>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="cv-entry">
+        <span class="cv-date">Sep 2021 – Present</span>
+        <div>
+          <h3>PhD in Civil Engineering</h3>
+          <p>The Hong Kong University of Science and Technology</p>
+          <ul><li>Advisors: Prof. Wei Zhang and Prof. Sen Li</li></ul>
+        </div>
+      </div>
+      <div class="cv-entry">
+        <span class="cv-date">Sep 2016 – Jul 2020</span>
+        <div>
+          <h3>Bachelor of Science</h3>
+          <p>Zhejiang University</p>
+          <ul>
+            <li>GPA 3.94/4.00, ranked 1st of 37</li>
+            <li>Selected for the Advanced Class of Engineering Education (minor), which admitted 40 of 6,000 students.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="cv-entry">
+        <span class="cv-date">Sep 2025 – Present</span>
+        <div>
+          <h3>Intern</h3>
+          <p>LimX Dynamics</p>
+        </div>
+      </div>
+      <div class="cv-entry">
+        <span class="cv-date">Mar 2025 – Sep 2025</span>
+        <div>
+          <h3>Visiting PhD Student</h3>
+          <p>Physical Intelligence Lab (Phi Lab), ZJU–UIUC Institute (ZJUI)</p>
+        </div>
+      </div>
+      <div class="cv-entry">
+        <span class="cv-date">Sep 2020 – Sep 2021</span>
+        <div>
+          <h3>Research Assistant</h3>
+          <p>CLEAR Lab, Southern University of Science and Technology (SUSTech)</p>
+          <ul><li>Advisor: Prof. Wei Zhang</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="research-experience">
+      <h2>Research Experience</h2>
+      <h3>PriorTrack: Humanoid motion tracking from sparse targets</h3>
+      <p>Trained a motion prior to generate full-body movements from sparse root and end-effector trajectories. Across ten actions on the Oli humanoid, replacing inverse-kinematics references with generated motions reduced wrist tracking error from 3.96 to 3.53 cm with the same whole-body controller.</p>
+
+      <h3>Graph-Retarget: Motion transfer across robot platforms</h3>
+      <p>Represented robot skeletons as graphs and guided a diffusion model with kinematic constraints. Evaluated motion transfer across five robots with different limb lengths, joint layouts and body proportions.</p>
+
+      <h3>Multi-Loco: Learning a shared locomotion policy</h3>
+      <p>Collaborated on a diffusion policy refined through residual reinforcement learning. The policy ran on four physical robot platforms and improved average return by 10.35% over the PPO baseline in simulation.</p>
+
+      <h3>Bipedal locomotion and balance recovery</h3>
+      <p>Proved convergence of a flatness-based optimization algorithm for a dual spring-loaded inverted pendulum using an augmented Lagrangian formulation. Applied Hamilton–Jacobi reachability analysis to determine when a humanoid must step to recover from a push.</p>
+
+      <h3>Real-time planning for quadruped manipulation and ball bumping</h3>
+      <p>Designed a collision-free planner that coordinates a quadruped’s base and arm in cluttered environments. Planning took 76 ms on average in simulation. Studied how to optimize takeoff timing and velocity so that a quadruped can intercept a moving ball in midair.</p>
+
+      <h3>Nonlinear covariance control</h3>
+      <p>Co-developed a stochastic differential dynamic programming algorithm that steers a nonlinear system to a specified terminal mean and covariance. Used a primal–dual update to enforce both constraints.</p>
+
+      <h3>Dexterous grasping and hand sensing</h3>
+      <p>At Zhejiang University (Sep 2018 – Jul 2020), designed position sensors and a glove for recording finger motion. Built a MuJoCo simulation to optimize grasp poses under the supervision of Prof. Hongtao Wang.</p>
+    </section>
+
+    <section id="publications">
+      <h2>Publications and Manuscripts</h2>
+      <p class="contribution-note">* Equal contribution</p>
+
+<article class="paper">
+  <div class="paper-details">
+    <h3>PriorTrack: High-Accuracy Humanoid Motion Tracking from Sparse References with a Learned Motion Prior</h3>
+    <p class="venue"><em>Manuscript</em></p>
+  </div>
+</article>
+
+<article class="paper">
+  <div class="paper-details">
+    <h3>Multi-Embodiment Robotic Retargeting Via Guided Diffusion Model</h3>
+    <p><strong>Zhefeng Cao</strong>, Ben Liu, Shunpeng Yang, Sen Li, Wei Zhang, Hua Chen</p>
+    <p class="venue"><cite>IEEE International Conference on Automation Science and Engineering (CASE)</cite>, <time datetime="2026">2026</time></p>
+    <p class="resources"><a href="https://ieeexplore.ieee.org/document/11704395" aria-label="paper for Multi-Embodiment Robotic Retargeting Via Guided Diffusion Model">paper</a> <a href="https://graph-retarget.github.io/" aria-label="website for Multi-Embodiment Robotic Retargeting Via Guided Diffusion Model">website</a></p>
+  </div>
+</article>
+
+<article class="paper">
+  <div class="paper-details">
+    <h3>Multi-Loco: Unifying Multi-Embodiment Legged Locomotion via Reinforcement Learning Augmented Diffusion</h3>
+    <p>Shunpeng Yang<sup>*</sup>, Zhen Fu<sup>*</sup>, <strong>Zhefeng Cao</strong>, Junde Guo, Patrick Wensing, Wei Zhang, Hua Chen</p>
+    <p class="venue"><cite>Conference on Robot Learning (CoRL)</cite>, <time datetime="2025">2025</time></p>
+    <p class="resources"><a href="https://arxiv.org/abs/2506.11470" aria-label="paper for Multi-Loco: Unifying Multi-Embodiment Legged Locomotion via Reinforcement Learning Augmented Diffusion">paper</a> <a href="https://multi-loco.github.io/" aria-label="website for Multi-Loco: Unifying Multi-Embodiment Legged Locomotion via Reinforcement Learning Augmented Diffusion">website</a></p>
+  </div>
+</article>
+
+<article class="paper">
+  <div class="paper-details">
+    <h3>An Augmented Lagrangian Perspective on Differential Flatness-Based Control of Dual Spring-Loaded Inverted Pendulum Model</h3>
+    <p><strong>Zhefeng Cao</strong>, Zejun Hong, Hua Chen</p>
+    <p class="venue"><cite>IEEE Control Systems Letters</cite>, <time datetime="2024">2024</time></p>
+    <p class="resources"><a href="https://ieeexplore.ieee.org/document/10752591" aria-label="paper for An Augmented Lagrangian Perspective on Differential Flatness-Based Control of Dual Spring-Loaded Inverted Pendulum Model">paper</a> <a href="https://www.wzhanglab.site/research-results/an-augmented-lagrangian-perspective-on-differential-flatness-based-control-of-dual-spring-loaded-inverted-pendulum-model-accepted-by-lcss-2024/" aria-label="website for An Augmented Lagrangian Perspective on Differential Flatness-Based Control of Dual Spring-Loaded Inverted Pendulum Model">website</a></p>
+  </div>
+</article>
+
+<article class="paper">
+  <div class="paper-details">
+    <h3>Real-Time Collision-Free Motion Planning and Control for Mobile Manipulation with Quadrupeds</h3>
+    <p><strong>Zhefeng Cao</strong>, Hua Chen, Sen Li, Wei Zhang</p>
+    <p class="venue"><cite>IEEE International Conference on Robotics and Biomimetics (ROBIO)</cite>, <time datetime="2023-12-04">2023</time></p>
+    <p class="resources"><a href="https://ieeexplore.ieee.org/document/10354901" aria-label="paper for Real-Time Collision-Free Motion Planning and Control for Mobile Manipulation with Quadrupeds">paper</a> <a href="https://www.wzhanglab.site/research-results/real-time-collision-free-motion-planning-and-control-for-mobile-manipulation-with-quadrupeds-accepted-by-robio-2023/" aria-label="website for Real-Time Collision-Free Motion Planning and Control for Mobile Manipulation with Quadrupeds">website</a></p>
+  </div>
+</article>
+
+<article class="paper">
+  <div class="paper-details">
+    <h3>Real-time Trajectory Optimization and Control for Ball Bumping with Quadruped Robots</h3>
+    <p>Qiayuan Liao, <strong>Zhefeng Cao</strong>, Hua Chen, Wei Zhang</p>
+    <p class="venue"><cite>arXiv preprint</cite>, <time datetime="2022">2022</time></p>
+    <p class="resources"><a href="https://arxiv.org/abs/2210.05195" aria-label="paper for Real-time Trajectory Optimization and Control for Ball Bumping with Quadruped Robots">paper</a></p>
+  </div>
+</article>
+
+<article class="paper">
+  <div class="paper-details">
+    <h3>Reachability-based Push Recovery for Humanoid Robots with Variable-Height Inverted Pendulum</h3>
+    <p>Shunpeng Yang, Hua Chen, Luyao Zhang, <strong>Zhefeng Cao</strong>, Patrick M. Wensing, Yizhang Liu, Jianxin Pang, Wei Zhang</p>
+    <p class="venue"><cite>IEEE International Conference on Robotics and Automation (ICRA)</cite>, <time datetime="2021">2021</time></p>
+    <p class="resources"><a href="https://ieeexplore.ieee.org/document/9561872" aria-label="paper for Reachability-based Push Recovery for Humanoid Robots with Variable-Height Inverted Pendulum">paper</a></p>
+  </div>
+</article>
+
+<article class="paper">
+  <div class="paper-details">
+    <h3>Nonlinear Covariance Control via Differential Dynamic Programming</h3>
+    <p>Zeji Yi<sup>*</sup>, <strong>Zhefeng Cao</strong><sup>*</sup>, Evangelos Theodorou, Yongxin Chen</p>
+    <p class="venue"><cite>American Control Conference (ACC)</cite>, <time datetime="2020">2020</time></p>
+    <p class="resources"><a href="https://ieeexplore.ieee.org/document/9147531" aria-label="paper for Nonlinear Covariance Control via Differential Dynamic Programming">paper</a></p>
+  </div>
+</article>
+    </section>
+
+    <section id="honors-and-awards">
+      <h2>Honors and Awards</h2>
+      <div class="cv-entry">
+        <span class="cv-date">2018</span>
+        <p>First Prize, University Students’ Physics Innovation Competition</p>
+      </div>
+      <div class="cv-entry">
+        <span class="cv-date">2017 – 2018</span>
+        <p>China National Scholarship (top 0.2%)</p>
+      </div>
+    </section>
+
+    <section id="technical-skills">
+      <h2>Technical Skills</h2>
+      <dl class="cv-facts">
+        <dt>Programming</dt><dd>Python, C++, C, MATLAB</dd>
+        <dt>Robotics and Engineering</dt><dd>MuJoCo, SolidWorks, Arduino, Linux (Ubuntu)</dd>
+      </dl>
+    </section>
+  </div>
+</div>
+<script src="assets/cv.js"></script>
 </main>
 </body>
 </html>

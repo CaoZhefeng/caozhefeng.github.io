@@ -1,6 +1,6 @@
 # Zhefeng Cao · academic homepage
 
-The English homepage starts with About Me and a right-hand profile column, followed by a single, reverse-chronological publication list. The CV page and the personal photo slot are intentionally empty.
+The English homepage starts with About Me and a right-hand profile column, followed by a single, reverse-chronological publication list. The CV shares the same publication data.
 
 ## Editing
 

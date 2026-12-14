@@ -18,7 +18,7 @@ def template(name):
     return Template((ROOT / "templates" / name).read_text(encoding="utf-8"))
 
 
-def render_paper(paper):
+def render_paper(paper, *, show_figure=True):
     links = paper.get("links", {})
     buttons = " ".join(
         f'<a href="{escape(links[label])}" aria-label="{label} for {escape(paper["title"])}">{label}</a>'
@@ -26,7 +26,7 @@ def render_paper(paper):
     )
     resources = f'<p class="resources">{buttons}</p>' if buttons else ""
     figure = ""
-    if paper.get("image"):
+    if show_figure and paper.get("image"):
         target = paper.get("image_source", paper["image"])
         figure = f"""
   <a class="paper-figure" href="{escape(target)}" aria-label="View figure for {escape(paper['title'])}">
@@ -63,7 +63,9 @@ def render_paper(paper):
 def build():
     records = json.loads((ROOT / "publications.json").read_text(encoding="utf-8"))
     records.sort(key=lambda p: (p.get("pinned", False), p.get("date", "")), reverse=True)
-    papers = "\n".join(render_paper(paper) for paper in records if not paper.get("hidden"))
+    visible = [paper for paper in records if not paper.get("hidden")]
+    papers = "\n".join(render_paper(paper) for paper in visible)
+    cv_papers = "\n".join(render_paper(paper, show_figure=False) for paper in visible)
     layout = template("layout.html")
     for filename, (label, source) in PAGES.items():
         links = []
@@ -71,7 +73,7 @@ def build():
             active = ' aria-current="page"' if target == filename else ""
             links.append(f'<a href="{target}"{active}>{PAGES[target][0]}</a>')
         page = layout.substitute(title=label, navigation=" ".join(links),
-                                 content=template(source).substitute(papers=papers))
+                                 content=template(source).substitute(papers=papers, cv_papers=cv_papers))
         (ROOT / "docs" / filename).write_text(page, encoding="utf-8")
 
 
