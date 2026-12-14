@@ -92,6 +92,7 @@
     "date": "2023-02-10",
     "venue": "International Conference on Mechatronics and Robotics Engineering (ICMRE)",
     "title": "Xiaotian-Hybrid: A Novel Wheeled-Quadruped Platform",
+    "hidden": true,
     "authors": [
       "Taiheng Ren",
       "Zhefeng Cao",

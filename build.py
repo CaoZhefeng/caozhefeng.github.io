@@ -63,7 +63,7 @@ def render_paper(paper):
 def build():
     records = json.loads((ROOT / "publications.json").read_text(encoding="utf-8"))
     records.sort(key=lambda p: (p.get("pinned", False), p.get("date", "")), reverse=True)
-    papers = "\n".join(render_paper(paper) for paper in records)
+    papers = "\n".join(render_paper(paper) for paper in records if not paper.get("hidden"))
     layout = template("layout.html")
     for filename, (label, source) in PAGES.items():
         links = []
