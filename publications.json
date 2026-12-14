@@ -21,7 +21,7 @@
     ],
     "links": {
       "paper": "https://ieeexplore.ieee.org/document/11704395",
-      "website": "https://github.com/graph-retarget/graph-retarget.github.io"
+      "website": "https://graph-retarget.github.io/"
     },
     "image": "assets/papers/retargeting.webp",
     "image_alt": "Different robot embodiments performing a shared reference motion",
