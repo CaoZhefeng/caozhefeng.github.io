@@ -1,0 +1,167 @@
+[
+  {
+    "title": "PriorTrack: High-Accuracy Humanoid Motion Tracking from Sparse References with a Learned Motion Prior",
+    "status": "Manuscript",
+    "image": "assets/papers/priortrack.webp",
+    "image_alt": "A learned motion prior turns sparse references into a full-body motion sequence for a humanoid to track.",
+    "pinned": true
+  },
+  {
+    "group": "first",
+    "date": "2026",
+    "venue": "IEEE International Conference on Automation Science and Engineering (CASE)",
+    "title": "Multi-Embodiment Robotic Retargeting Via Guided Diffusion Model",
+    "authors": [
+      "Zhefeng Cao",
+      "Ben Liu",
+      "Shunpeng Yang",
+      "Sen Li",
+      "Wei Zhang",
+      "Hua Chen"
+    ],
+    "links": {
+      "paper": "https://ieeexplore.ieee.org/document/11704395",
+      "website": "https://github.com/graph-retarget/graph-retarget.github.io"
+    },
+    "image": "assets/papers/retargeting.webp",
+    "image_alt": "Different robot embodiments performing a shared reference motion",
+    "image_source": "https://arxiv.org/html/2505.20857v2/fig/front.png"
+  },
+  {
+    "group": "first",
+    "date": "2024",
+    "venue": "IEEE Control Systems Letters",
+    "title": "An Augmented Lagrangian Perspective on Differential Flatness-Based Control of Dual Spring-Loaded Inverted Pendulum Model",
+    "authors": [
+      "Zhefeng Cao",
+      "Zejun Hong",
+      "Hua Chen"
+    ],
+    "links": {
+      "paper": "https://ieeexplore.ieee.org/document/10752591",
+      "website": "https://www.wzhanglab.site/research-results/an-augmented-lagrangian-perspective-on-differential-flatness-based-control-of-dual-spring-loaded-inverted-pendulum-model-accepted-by-lcss-2024/"
+    },
+    "image": "assets/papers/dual-slip.webp",
+    "image_alt": "Figure from the study of differential flatness for the dual spring-loaded inverted pendulum",
+    "image_source": "https://www.wzhanglab.site/publications/"
+  },
+  {
+    "group": "first",
+    "date": "2023-12-04",
+    "venue": "IEEE International Conference on Robotics and Biomimetics (ROBIO)",
+    "title": "Real-Time Collision-Free Motion Planning and Control for Mobile Manipulation with Quadrupeds",
+    "authors": [
+      "Zhefeng Cao",
+      "Hua Chen",
+      "Sen Li",
+      "Wei Zhang"
+    ],
+    "links": {
+      "paper": "https://ieeexplore.ieee.org/document/10354901",
+      "website": "https://www.wzhanglab.site/research-results/real-time-collision-free-motion-planning-and-control-for-mobile-manipulation-with-quadrupeds-accepted-by-robio-2023/"
+    },
+    "image": "assets/papers/mobile-manipulation.webp",
+    "image_alt": "Quadruped and arm navigating a cluttered workspace",
+    "image_source": "https://www.wzhanglab.site/research-results/real-time-collision-free-motion-planning-and-control-for-mobile-manipulation-with-quadrupeds-accepted-by-robio-2023/"
+  },
+  {
+    "group": "collaboration",
+    "date": "2025",
+    "venue": "Conference on Robot Learning (CoRL)",
+    "title": "Multi-Loco: Unifying Multi-Embodiment Legged Locomotion via Reinforcement Learning Augmented Diffusion",
+    "co_first_authors": ["Shunpeng Yang", "Zhen Fu"],
+    "authors": [
+      "Shunpeng Yang",
+      "Zhen Fu",
+      "Zhefeng Cao",
+      "Junde Guo",
+      "Patrick Wensing",
+      "Wei Zhang",
+      "Hua Chen"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2506.11470",
+      "website": "https://multi-loco.github.io/"
+    },
+    "image": "assets/papers/multi-loco.webp",
+    "image_alt": "Multi-Loco locomotion policy across legged robot platforms",
+    "image_source": "https://multi-loco.github.io/static/images/multi-loco.png"
+  },
+  {
+    "group": "collaboration",
+    "date": "2023-02-10",
+    "venue": "International Conference on Mechatronics and Robotics Engineering (ICMRE)",
+    "title": "Xiaotian-Hybrid: A Novel Wheeled-Quadruped Platform",
+    "authors": [
+      "Taiheng Ren",
+      "Zhefeng Cao",
+      "Hua Chen",
+      "Wei Zhang"
+    ],
+    "links": {
+      "paper": "https://ieeexplore.ieee.org/document/10106567"
+    },
+    "image": "assets/papers/xiaotian.webp",
+    "image_alt": "CAD model of the Xiaotian-Hybrid wheeled quadruped",
+    "image_source": "https://figures.semanticscholar.org/39926446808338b3790023fa8c8556d7bb64dccc/2-Figure1-1.png"
+  },
+  {
+    "group": "collaboration",
+    "date": "2022",
+    "venue": "arXiv preprint",
+    "title": "Real-time Trajectory Optimization and Control for Ball Bumping with Quadruped Robots",
+    "authors": [
+      "Qiayuan Liao",
+      "Zhefeng Cao",
+      "Hua Chen",
+      "Wei Zhang"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2210.05195"
+    },
+    "image": "assets/papers/ball-bumping.webp",
+    "image_alt": "Quadruped performing a ball-bumping maneuver",
+    "image_source": "https://arxiv.org/html/2210.05195v1/figure/intro_trash.jpg"
+  },
+  {
+    "group": "collaboration",
+    "date": "2021",
+    "venue": "IEEE International Conference on Robotics and Automation (ICRA)",
+    "title": "Reachability-based Push Recovery for Humanoid Robots with Variable-Height Inverted Pendulum",
+    "authors": [
+      "Shunpeng Yang",
+      "Hua Chen",
+      "Luyao Zhang",
+      "Zhefeng Cao",
+      "Patrick M. Wensing",
+      "Yizhang Liu",
+      "Jianxin Pang",
+      "Wei Zhang"
+    ],
+    "links": {
+      "paper": "https://ieeexplore.ieee.org/document/9561872"
+    },
+    "image": "assets/papers/reach.webp",
+    "image_alt": "UBTECH Walker robot and its MuJoCo simulation",
+    "image_source": "https://figures.semanticscholar.org/7400e7482a63bed05f4c871185fb09f5e0d47221/1-Figure1-1.png"
+  },
+  {
+    "group": "collaboration",
+    "date": "2020",
+    "venue": "American Control Conference (ACC)",
+    "title": "Nonlinear Covariance Control via Differential Dynamic Programming",
+    "co_first_authors": ["Zeji Yi", "Zhefeng Cao"],
+    "authors": [
+      "Zeji Yi",
+      "Zhefeng Cao",
+      "Evangelos Theodorou",
+      "Yongxin Chen"
+    ],
+    "links": {
+      "paper": "https://ieeexplore.ieee.org/document/9147531"
+    },
+    "image": "assets/papers/covariance.webp",
+    "image_alt": "Covariance evolution in the differential dynamic programming experiment",
+    "image_source": "https://arxiv.org/html/1911.09283v1/Cov_3D.jpg"
+  }
+]
